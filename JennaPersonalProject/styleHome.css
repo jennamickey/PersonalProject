@@ -1,0 +1,96 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: beige; 
+    color: rgb(109, 109, 109); 
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: blueviolet;
+}
+
+header {
+    background-color: whitesmoke; 
+    box-shadow: 0 2px 4px gray; 
+    padding: 10px 20px;
+}
+
+nav {
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 25px;
+    margin-bottom: 20px;    
+    text-align: right;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+    justify-content: flex-end; 
+}
+
+nav li {
+    margin: 0 15px;
+    padding: 5px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: blueviolet;
+}
+
+#intro {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: whitesmoke; 
+    border-radius: 10px;
+}
+
+#welcome-text {
+    padding: 0 80px 0 0; 
+}
+
+#welcome-text h1 {
+    font-size: 35px;
+    margin-bottom: 0;
+}
+
+#welcome-text h3 {
+    color: gray; 
+    margin-top: 5px;
+}
+
+#my-photo img {
+    width: 350px; 
+    height: auto;
+    border-radius: 10px; 
+    object-fit: cover; 
+    border: 5px solid blueviolet; 
+    box-shadow: 0 4px 8px gray;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(74, 74, 74); 
+    color: white;
+    margin-top: 40px;
+}
